@@ -40,3 +40,25 @@ public class Bank {
 }
 
 ```
+![image](https://github.com/hero65100/ICSE/assets/152681727/de5ab52f-bdd8-46e8-afd5-4bf26c9d48d8)
+
+``` java
+import java.util.*;
+public class Series {
+	public static void main(String[]args){
+		Scanner sc = new Scanner(System.in);
+		System.out.println("Enter 'a' ");
+		int a=sc.nextInt();
+		System.out.println("Enter 'n' ");
+		int n=sc.nextInt();
+		double s=0;
+		for(int i=1;i<=n;i++){
+			if(i%2==0)
+				s=s-(Math.pow(a,i)/i);
+			else
+				s=s+(Math.pow(a,i)/i);
+		}
+		System.out.println("The sum = "+s);
+	}
+}
+```
