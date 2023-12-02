@@ -2,6 +2,12 @@ Welcome to the ICSE wiki!
 ![image](https://github.com/hero65100/ICSE/assets/152681727/bd699a9b-23ca-4260-9c7f-37d068fd750b)
 
 
+
+
+
+
+
+``` java
 import java.util.*;
 public class Bank {
 	private void x(int p, int r, int n, char op) {
@@ -33,3 +39,4 @@ public class Bank {
 
 }
 
+```
