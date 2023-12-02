@@ -62,3 +62,19 @@ public class Series {
 	}
 }
 ```
+
+```java
+import java.util.*;
+public class Series2 {
+	public static void main(String[]args){
+		Scanner sc=new Scanner(System.in);
+		System.out.println("Enter 'n' ");
+		int n=sc.nextInt();
+		int s=1;
+		for(int i=1;i<=n;i++){
+			s=s+i;
+		}
+		System.out.println("sum series = "+s);
+	}
+}
+```
