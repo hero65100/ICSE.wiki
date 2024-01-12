@@ -78,3 +78,45 @@ public class Series2 {
 	}
 }
 ```
+Function overloading program 
+```java
+import java.util.*;
+class Poly{
+   void polygon(int n,char ch){
+        for(int i=1;i<=n,i++){
+           for(int j=1;j<=n;j++){
+              SOP(ch);
+            }
+            SOPln();
+         }
+    }
+    void polygon(int x; int y){
+         for(int i=1;i<=y;i++){
+           for(int j=1;j<=x;j++){
+              SOP("@");`
+            }
+         }
+     }
+     void polygon(){
+          for(int i=1;i<=4;i++){
+             for(int j=1;j<i;j++){
+                 SOP("*");
+              }
+              SOPln();
+           }
+     }
+     public class static void main(String[]args){
+         Scanner sc=new Scanner(System.in);
+         Poly obj=new Poly();
+         System.out.println("Enter value of n and character"):
+         int n=sc.nextInt();
+         char ch=sc.next().charAt(0);
+         System.out.println("Enter the value of x & y");
+         int x=sc.nextInt();
+         int y=sc.nextInt();
+         obj.polygon(n,ch);
+         obj.polygon(x,y);
+         obj.polygon();
+     }
+}
+```
