@@ -120,3 +120,39 @@ class Poly{
      }
 }
 ```
+
+Twisted Prime number
+```java
+public class TwistedPrimeNo {
+	static boolean primeCheck(int i){
+		for(int j=2;j<=Math.sqrt(i);j++){
+			if(i%j==0){
+				return false;
+			}
+		}
+		return true;
+	}
+	
+	public static void main(String[] args) {
+		for(int i=1;i<=100;i++){
+			int no=i;
+			int sum=0;
+			int n=i;
+			while(n!=0){
+				int rev=n%10;
+				sum=sum*10+rev;
+				n=n/10;
+			}
+			int revno=sum;
+			if(primeCheck(no)&&primeCheck(revno)){
+				System.out.println(no+" is a twisted prime number");
+			}
+			else{
+				System.out.println(no+" is not a twisted prime number");
+			}
+		}
+
+	}
+
+}
+```
