@@ -156,3 +156,22 @@ public class TwistedPrimeNo {
 
 }
 ```
+
+Write  a program to print n terms of series 1,(1+2),(1+2+3),......
+```java
+import java.util.*;
+public class Siri2 {
+	public static void main(String[]args){
+		Scanner sc=new Scanner(System.in);
+		System.out.println("Enter n");
+		int n=sc.nextInt();
+		for(int i=1;i<=n;i++){
+			int sum=0;
+			for(int j=1;j<=i;j++){
+				sum=sum+j;
+			}
+			System.out.print(sum+",");
+		}
+	}
+}
+```
